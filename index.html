@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* Desktop Image */
+.desktop-img {
+    width:1500px;
+    height:700px;
+    position:absolute;
+    z-index:-1; 
+    top:0;
+    left:0;
+}
+
+/* Mobile Image (hidden on desktop) */
+.mobile-img {
+    display:none;
+    width:100%;
+    height:100vh;
+    object-fit:cover;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:-1;
+}
+
+/* Text container */
+.qq {
+    text-align:center;
+    color:white;
+}
+
+/* Text */
+p {
+    font-size:30px;
+    padding-top:300px;
+}
+
+/* Button */
+.btn{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4e50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+}
+
+/* MOBILE STYLES */
+@media screen and (max-width: 600px){
+
+    /* Hide desktop, show mobile */
+    .desktop-img { display:none; }
+    .mobile-img { display:block; }
+
+    .qq{
+        height:100vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:20px;
+    }
+
+    p {
+        font-size:20px;
+        padding-top:0;
+    }
+
+    .btn{
+        font-size:14px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Desktop and Mobile Images -->
+<img src="pic2.jpg" class="desktop-img">
+<img src="pic2-mobile.jpg" class="mobile-img">
+
+<div class="qq">
+<p>
+Happy Birthday to my <font color="red">favorite person..❤️</font><br>
+Happy 24..😍<br>
+Always be happy and wishing you all success in your life..🫶🏻
+</p>
+
+<a href="quotes.html">
+<center><button class="btn">Click..</button></center>
+</a>
+</div>
+
+</body>
+</html>
